@@ -1,0 +1,40 @@
+# See: https://doc.rust-lang.org/cargo/reference/manifest.html
+
+[package]
+name = "asimov-cli"
+version = "25.0.0-dev.0"
+authors = ["ASIMOV Project <support@asimov.sh>"]
+edition = "2021"
+rust-version = "1.81"
+description = "ASIMOV Command-Line Interface (CLI)"
+#documentation = ""
+readme = true
+homepage = "https://cli.asimov.sh"
+repository = "https://github.com/asimov-platform/asimov-cli"
+license = "Unlicense"
+keywords = ["asimov", "ai", "cli"]
+categories = ["text-processing"]
+publish = true
+
+[features]
+default = ["all"]
+all = []
+unstable = ["all"]
+
+[build-dependencies]
+cfg_aliases = "0.2"
+shadow-rs = { version = "0.34", features = ["tzdb"], default-features = false }
+cc = "1.1"
+
+[dependencies]
+clap = { version = "4.5", default-features = false }
+clientele = "0.2.5"
+
+[[bin]]
+name = "asimov"
+path = "src/main.rs"
+
+[profile.release]
+opt-level = 3
+strip = "symbols"
+#debug = true
