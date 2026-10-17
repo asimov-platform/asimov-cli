@@ -612,7 +612,7 @@ dependencies = [
 [[package]]
 name = "asimov-remote"
 version = "25.7.5"
-source = "git+https://github.com/asimov-platform/asimov-sdk.git#306ac570d2d36340d1ed65f109dde09ea6e0b208"
+source = "git+https://github.com/asimov-platform/asimov-sdk.git#a55334903e67c61867220c0e948940d0f572fd09"
 dependencies = [
  "agent-detector",
  "asimov-flow",
