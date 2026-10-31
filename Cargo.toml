@@ -210,25 +210,25 @@ pkg-url = "{ repo }/releases/download/{ version }/{ name }-{ os-name }-arm{ arch
 pkg-url = "{ repo }/releases/download/{ version }/{ name }-{ os-name }-x64{ archive-suffix }"
 
 [patch.crates-io]
-asimov-config = { git = "https://github.com/asimov-platform/asimov-sdk.git", rev = "d4d184ef18b4aff33ce4169338b3fc006abd1c45" }
-asimov-core = { git = "https://github.com/asimov-platform/asimov-sdk.git", rev = "d4d184ef18b4aff33ce4169338b3fc006abd1c45" }
-asimov-directory = { git = "https://github.com/asimov-platform/asimov-sdk.git", rev = "d4d184ef18b4aff33ce4169338b3fc006abd1c45" }
-asimov-env = { git = "https://github.com/asimov-platform/asimov-sdk.git", rev = "d4d184ef18b4aff33ce4169338b3fc006abd1c45" }
-asimov-flow = { git = "https://github.com/asimov-platform/asimov-sdk.git", rev = "d4d184ef18b4aff33ce4169338b3fc006abd1c45" }
-asimov-http = { git = "https://github.com/asimov-platform/asimov-sdk.git", rev = "d4d184ef18b4aff33ce4169338b3fc006abd1c45" }
-asimov-huggingface = { git = "https://github.com/asimov-platform/asimov-sdk.git", rev = "d4d184ef18b4aff33ce4169338b3fc006abd1c45" }
-asimov-id = { git = "https://github.com/asimov-platform/asimov-sdk.git", rev = "d4d184ef18b4aff33ce4169338b3fc006abd1c45" }
-asimov-installer = { git = "https://github.com/asimov-platform/asimov-sdk.git", rev = "d4d184ef18b4aff33ce4169338b3fc006abd1c45" }
-asimov-kb = { git = "https://github.com/asimov-platform/asimov-sdk.git", rev = "d4d184ef18b4aff33ce4169338b3fc006abd1c45" }
-asimov-keyring = { git = "https://github.com/asimov-platform/asimov-sdk.git", rev = "d4d184ef18b4aff33ce4169338b3fc006abd1c45" }
-asimov-module = { git = "https://github.com/asimov-platform/asimov-sdk.git", rev = "d4d184ef18b4aff33ce4169338b3fc006abd1c45" }
-asimov-module-kit = { git = "https://github.com/asimov-platform/asimov-sdk.git", rev = "d4d184ef18b4aff33ce4169338b3fc006abd1c45" }
-asimov-patterns = { git = "https://github.com/asimov-platform/asimov-sdk.git", rev = "d4d184ef18b4aff33ce4169338b3fc006abd1c45" }
-asimov-prompt = { git = "https://github.com/asimov-platform/asimov-sdk.git", rev = "d4d184ef18b4aff33ce4169338b3fc006abd1c45" }
-asimov-protocol = { git = "https://github.com/asimov-platform/asimov-sdk.git", rev = "d4d184ef18b4aff33ce4169338b3fc006abd1c45" }
-asimov-proxy = { git = "https://github.com/asimov-platform/asimov-sdk.git", rev = "d4d184ef18b4aff33ce4169338b3fc006abd1c45" }
-asimov-registry = { git = "https://github.com/asimov-platform/asimov-sdk.git", rev = "d4d184ef18b4aff33ce4169338b3fc006abd1c45" }
-asimov-remote = { git = "https://github.com/asimov-platform/asimov-sdk.git", rev = "d4d184ef18b4aff33ce4169338b3fc006abd1c45" }
-asimov-runner = { git = "https://github.com/asimov-platform/asimov-sdk.git", rev = "d4d184ef18b4aff33ce4169338b3fc006abd1c45" }
-asimov-snapshot = { git = "https://github.com/asimov-platform/asimov-sdk.git", rev = "d4d184ef18b4aff33ce4169338b3fc006abd1c45" }
-asimov-telemetry = { git = "https://github.com/asimov-platform/asimov-sdk.git", rev = "d4d184ef18b4aff33ce4169338b3fc006abd1c45" }
+asimov-config = { git = "https://github.com/asimov-platform/asimov-sdk.git", rev = "52d1a07c470019e111d340d97f94dff9d4626340" }
+asimov-core = { git = "https://github.com/asimov-platform/asimov-sdk.git", rev = "52d1a07c470019e111d340d97f94dff9d4626340" }
+asimov-directory = { git = "https://github.com/asimov-platform/asimov-sdk.git", rev = "52d1a07c470019e111d340d97f94dff9d4626340" }
+asimov-env = { git = "https://github.com/asimov-platform/asimov-sdk.git", rev = "52d1a07c470019e111d340d97f94dff9d4626340" }
+asimov-flow = { git = "https://github.com/asimov-platform/asimov-sdk.git", rev = "52d1a07c470019e111d340d97f94dff9d4626340" }
+asimov-http = { git = "https://github.com/asimov-platform/asimov-sdk.git", rev = "52d1a07c470019e111d340d97f94dff9d4626340" }
+asimov-huggingface = { git = "https://github.com/asimov-platform/asimov-sdk.git", rev = "52d1a07c470019e111d340d97f94dff9d4626340" }
+asimov-id = { git = "https://github.com/asimov-platform/asimov-sdk.git", rev = "52d1a07c470019e111d340d97f94dff9d4626340" }
+asimov-installer = { git = "https://github.com/asimov-platform/asimov-sdk.git", rev = "52d1a07c470019e111d340d97f94dff9d4626340" }
+asimov-kb = { git = "https://github.com/asimov-platform/asimov-sdk.git", rev = "52d1a07c470019e111d340d97f94dff9d4626340" }
+asimov-keyring = { git = "https://github.com/asimov-platform/asimov-sdk.git", rev = "52d1a07c470019e111d340d97f94dff9d4626340" }
+asimov-module = { git = "https://github.com/asimov-platform/asimov-sdk.git", rev = "52d1a07c470019e111d340d97f94dff9d4626340" }
+asimov-module-kit = { git = "https://github.com/asimov-platform/asimov-sdk.git", rev = "52d1a07c470019e111d340d97f94dff9d4626340" }
+asimov-patterns = { git = "https://github.com/asimov-platform/asimov-sdk.git", rev = "52d1a07c470019e111d340d97f94dff9d4626340" }
+asimov-prompt = { git = "https://github.com/asimov-platform/asimov-sdk.git", rev = "52d1a07c470019e111d340d97f94dff9d4626340" }
+asimov-protocol = { git = "https://github.com/asimov-platform/asimov-sdk.git", rev = "52d1a07c470019e111d340d97f94dff9d4626340" }
+asimov-proxy = { git = "https://github.com/asimov-platform/asimov-sdk.git", rev = "52d1a07c470019e111d340d97f94dff9d4626340" }
+asimov-registry = { git = "https://github.com/asimov-platform/asimov-sdk.git", rev = "52d1a07c470019e111d340d97f94dff9d4626340" }
+asimov-remote = { git = "https://github.com/asimov-platform/asimov-sdk.git", rev = "52d1a07c470019e111d340d97f94dff9d4626340" }
+asimov-runner = { git = "https://github.com/asimov-platform/asimov-sdk.git", rev = "52d1a07c470019e111d340d97f94dff9d4626340" }
+asimov-snapshot = { git = "https://github.com/asimov-platform/asimov-sdk.git", rev = "52d1a07c470019e111d340d97f94dff9d4626340" }
+asimov-telemetry = { git = "https://github.com/asimov-platform/asimov-sdk.git", rev = "52d1a07c470019e111d340d97f94dff9d4626340" }
