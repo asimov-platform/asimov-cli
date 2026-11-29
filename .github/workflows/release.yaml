@@ -12,7 +12,7 @@ jobs:
   build-and-release:
     name: Build and release
     # Pinned like `ci.yaml`; its nested workflows still use `@master`.
-    uses: asimov-platform/actions/.github/workflows/build-and-release-rust-package.yaml@2ff9f75cfbd6d790273dbb3e3a038048916dfef1
+    uses: asimov-platform/actions/.github/workflows/build-and-release-rust-package.yaml@d923809c1ff52bdfc011930e7ff5d76b4c26adf0
     permissions:
       contents: read
       packages: write
