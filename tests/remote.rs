@@ -33,7 +33,8 @@ impl Sandbox {
             .env("HOME", self.home.path())
             .env("USERPROFILE", self.home.path())
             .env("ASIMOV_ROOT", self.state.as_str())
-            .env("ASIMOV_KEYRING_BACKEND", "file")
+            // the file keyring is Unix-only; elsewhere, use the native one
+            .env("ASIMOV_KEYRING_BACKEND", if cfg!(unix) { "file" } else { "native" })
             .env("DO_NOT_TRACK", "1")
             .env("PATH", self.home.path())
             .stdin(Stdio::null());

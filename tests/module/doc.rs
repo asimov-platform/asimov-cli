@@ -17,7 +17,7 @@ fn doc(root: &TempDir) -> Result<Run> {
         .args(["module", "doc", "demo"])
         .env("ASIMOV_ROOT", root.path())
         .env("HOME", root.path())
-        .env("ASIMOV_KEYRING_BACKEND", "file")
+        .env("ASIMOV_KEYRING_BACKEND", crate::KEYRING_BACKEND)
         .env("DO_NOT_TRACK", "1")
         .current_dir(root.path())
         .stdin(Stdio::null())
